@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Neon Strip 777</title>
+  <link rel="icon" href="data:," />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -32,12 +33,32 @@
       <div class="actions">
         <button id="bet-down" type="button">-$25</button>
         <button id="bet-up" type="button">+$25</button>
+        <button id="reset-btn" type="button">Reset</button>
+        <button id="paytable-btn" type="button">Paytable</button>
         <button id="spin-btn" class="spin-btn" type="button">SPIN</button>
       </div>
     </div>
 
     <div class="status" id="status">Place your bet and hit SPIN (or Space).</div>
   </main>
+
+  <dialog id="paytable-modal" class="paytable-modal">
+    <div class="modal-head">
+      <h2>Paytable</h2>
+      <button id="close-paytable" type="button">Close</button>
+    </div>
+    <table class="paytable-grid">
+      <thead>
+        <tr>
+          <th>Symbol</th>
+          <th>3-of-a-Kind</th>
+          <th>Weight</th>
+        </tr>
+      </thead>
+      <tbody id="paytable-rows"></tbody>
+    </table>
+    <p class="modal-note">Bonus: 2x Cherry on the first two reels pays 2x bet.</p>
+  </dialog>
 
   <script src="app.js"></script>
 </body>
