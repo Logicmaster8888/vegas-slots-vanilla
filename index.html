@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neon Strip 777</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="cabinet">
+    <div class="marquee">Neon Strip 777</div>
+
+    <section class="reels-shell" aria-label="Slot machine reels">
+      <div class="payline"></div>
+      <div class="reel-window"><div class="reel-strip" id="reel-0"></div></div>
+      <div class="reel-window"><div class="reel-strip" id="reel-1"></div></div>
+      <div class="reel-window"><div class="reel-strip" id="reel-2"></div></div>
+    </section>
+
+    <div class="controls">
+      <div class="meters">
+        <div class="meter">
+          <span>Bankroll</span>
+          <strong id="bankroll">$1000</strong>
+        </div>
+        <div class="meter">
+          <span>Bet</span>
+          <strong id="bet">$25</strong>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button id="bet-down" type="button">-$25</button>
+        <button id="bet-up" type="button">+$25</button>
+        <button id="spin-btn" class="spin-btn" type="button">SPIN</button>
+      </div>
+    </div>
+
+    <div class="status" id="status">Place your bet and hit SPIN (or Space).</div>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
